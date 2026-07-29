@@ -1,0 +1,787 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body, p, section, h1, h2, h3, h4, h5, h6 div{
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../font/Manrope-Bold.ttf') format('truetype');
+    font-weight: bolder;
+    font-style:normal;
+}
+
+@font-face {
+    font-family: 'Roboto Flex';
+    src: url('../font/RobotoFlex.ttf') format('truetype');
+    font-weight: bolder;
+    font-style:normal;
+}
+
+a, p{
+    font-family: 'Roboto Flex', sans-serif;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: 'Manrope', sans-serif;
+}
+
+/*Navigation section*/
+header{
+    background: #FFF8F3;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 60px;
+    padding-right: 60px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #34171738;
+}
+
+nav{
+    display: none;
+}
+
+.link-container{
+    display: flex;
+    gap: 40px;
+}
+
+.link{
+    font-family: 'Roboto Flex', sans-serif;
+    color: #17341D;
+}
+
+.about-link, .btn-story{
+    cursor: pointer;
+}
+
+.logo{
+    font-family: 'Manrope', sans-serif;
+    color: #17341D;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.btn{
+    background: #17341D;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+/*End of Navigation*/
+
+/*Hero Section*/
+.hero-section{
+    background: linear-gradient(-40deg, #2d6337, #17341D);
+    height: 120vh;
+    padding-left: 60px;
+    padding-right: 60px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.badge{
+    display: flex;
+    gap: 10px;
+    background: #214929;
+    padding: 5px;
+    width: 36%;
+    justify-content: center;
+    border-radius: 15px;
+    border: 1px solid #2d6337;
+}
+
+#badge-text{
+    color: white;
+    font-size: 11.5px;
+}
+
+.hero-info{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 50%;
+}
+
+.hero-text{
+    color: white;
+    font-size: 70px;
+    letter-spacing: -4px;
+    line-height: 80px;
+}
+
+.hero-subtext{
+    color: white;
+    font-size: 16px;
+}
+
+.hero-imgs{
+    width: 50%;
+}
+
+.hero-img{
+    width: 300px;
+    height: 370px;
+    border: 5px white solid;
+    border-radius: 5px;
+}
+
+#picone{
+    position: absolute;
+    top: 250px;
+    right: 300px;
+    transform: rotate(-6deg);
+}
+
+#pictwo{
+    position: absolute;
+    right: 100px;
+    top: 340px;
+    transform: rotate(6deg);
+}
+
+.btn-group{
+    display: flex;
+    gap: 15px;
+}
+
+.btn-shop{
+    background: #C8ECC9;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 18px;
+    padding-right: 18px;
+    color: #17341D;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.btn-story{
+    border: 1px solid white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 18px;
+    padding-right: 18px;
+    font-size: 14px;
+    border-radius: 5px;
+    color: white;
+}
+
+.stats{
+    display: flex;
+    gap: 40px;
+}
+
+.protein h1, .natural h1, .additives h1{
+    font-size: 25px;
+    color: white;
+}
+
+.protein p, .natural p, .additives p{
+    color: white;
+    font-size: 14px;
+    font-weight: 100;
+}
+
+hr{
+    width: 1px;
+    border: none;
+    background-color: #80b88a8a;
+}
+/*End of Hero Section*/
+
+
+/*Problem Section*/
+.problem-section{
+    background: #FFF8F3;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.icon{
+    width: 40px;
+    height: 40px;
+    color: #17341D;
+    background: #d6cec9;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.problems{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.problem-header{
+    text-align: center;
+}
+
+.problem-header h1{
+    color: #17341D;
+    font-size: 40px;
+    line-height: 45px;
+}
+
+.poor-growth, .difficult, .low-energy{
+    width: 100%;
+    text-align: center;
+}
+
+.problem-text{
+    color: #17341D;
+}
+/*End of Problem Section*/
+
+
+/*Solution Section*/
+.solution-section{
+    background: #FFF8F3;
+    padding-top: 100px;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 100px;
+    display: flex;
+    gap: 50px;
+}
+
+.solution-info{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    height: 80vh;
+    justify-content: center;
+}
+
+.solution-img{
+    display: flex;
+    width: 50%;
+    height: 80vh;
+    align-items: center;
+}
+
+.solution-image{
+    width: 100%;
+    max-height: 80%;
+}
+
+.solution-p{
+    color: #341717;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.solution-header-h1, .solution-header-p{
+    color: #17341D;
+}
+
+.solution-header-h1{
+    font-size: 40px;
+    line-height: 45px;
+    letter-spacing: -1px;
+}
+
+.check-icon{
+    width: 25px;
+    height: 25px;
+}
+
+.solutions{
+    display: flex;
+    gap: 15px;
+}
+
+.solution-text{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.solution-text h4{
+    font-size: 20px;
+    color: #17341D;
+}
+
+.solution-text p{
+    color: #17341D;
+    font-size: 16px;
+}
+/*End of solution Section*/
+
+/*About Section*/
+.about-section{
+    background: #FFF8F3;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    width: 50%;
+    align-self: center;
+    justify-self: center;
+    position: fixed;
+    top: 14%;
+    left: 18%;
+    z-index: 10;
+    height: 50vh;
+    border-radius: 10px;
+    border: 1px solid #341717;
+    box-shadow: 1px 5px 5px #3417175e;
+}
+
+.owner-img{
+    text-align: center;
+}
+
+#owner-img{
+    width: 150px;
+    height: 190px;
+    border-radius: 50%;
+}
+
+.about{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    text-align: center;
+    width: 50%;
+}
+/*End of About Section*/
+
+
+/*Why Section or Benefits Section*/
+.why-section{
+    background: #F6ECE3;
+    padding: 100px 60px 100px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.why-header{
+    text-align: center;
+}
+
+.why-header h1{
+    font-size: 40px;
+}
+
+.why-header h1, .why-header p{
+    color: #17341D;
+}
+
+.why-body{
+    display: flex;
+    gap: 40px;
+}
+
+.why-icons{
+    width: 25px;
+    height: 25px;
+    background: #d6cec9;
+    padding: 15px;
+    border-radius: 50%;
+}
+
+.benefit{
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+.benefit h4, .benefit p{
+    color: #17341D;
+}
+/*End of Why or Benefits Section*/
+
+
+/*Steps Section*/
+.how-it-works-section{
+    background:#FFF8F3;
+    padding: 100px 60px 100px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.how-header{
+    text-align: center;
+}
+
+.how-header h1{
+    font-size: 40px;
+    color: #17341D;
+}
+
+.steps{
+    display: flex;
+    gap: 100px;
+}
+
+.how-steps{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.step-no{
+    background: #17341D;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.step-no h1{
+    color: #FFF8F3;
+}
+
+.step-details h4, .step-details p{
+    color: #17341D;
+}
+/*End of Steps Section*/
+
+
+/*Product Section*/
+.product-section{
+    background: #F6ECE3;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    gap: 50px;
+}
+
+.product-header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.product-header-h1{
+    color: #17341D;
+    font-size: 40px;
+}
+
+.product-header-p{
+    color: #17341D;
+}
+
+.products{
+    display: flex;
+    gap: 80px;
+}
+
+.product{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 1px 10px 15px #be7a7a3b;
+}
+
+.product-detail{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 40px;
+    height: 35vh;
+    border-radius: 0px 0px 15px 15px;
+}
+
+.product-img-block{
+    height: 65vh;
+}
+
+.product-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.name-and-amount{
+    display: flex;
+    justify-content: space-between;
+}
+
+.name-and-amount h4{
+    font-size: 18px;
+}
+
+.product-btns{
+    display: flex;
+    gap: 10px;
+}
+
+.btn-add{
+    background: #17341D;
+    border-radius: 10px;
+    padding: 10px 15px 10px 15px;
+    color: white;
+    font-size: 14px;
+}
+
+.btn-view{
+    background: #341717;
+    border-radius: 10px;
+    padding: 10px 15px 10px 15px;
+    color: white;
+    font-size: 14px;
+}
+/*End of Product Section*/
+
+
+/*FAQ Section*/
+.faq-section{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    background: #FFF8F3;
+    padding: 100px;
+}
+
+.faq-header{
+    text-align: center;
+}
+
+.faq-header h1{
+    font-size: 40px;
+    color: #17341D;
+}
+
+.faq{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    gap: 10px;
+}
+
+.faq-icon{
+    width: 15px;
+    height: 15px;
+}
+
+.question{
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.question h4, .answer p{
+    color: #17341D;
+}
+
+.divider{
+    margin: 10px 0px 10px 0px;
+    height: 1px;
+    background: #17341d3d;
+    width: 60%;
+    justify-self: center;
+}
+
+footer{
+    background: #17341D;
+    padding: 100px 60px 100px 60px;
+    display: flex;
+    gap: 50px;
+}
+
+.footer-about, .quick-links, .customer-care, .contact{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-about h1, .quick-links h1, .customer-care h1, .contact h1{
+    font-size: 18px;
+    color: white;
+}
+
+.footer-about p{
+    color: white;
+}
+
+.footer-links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-link{
+    color: white;
+    font-size: 14.5px;
+}
+
+.phone, .address, .email{
+    display: flex;
+    gap: 15px;
+}
+
+.phone p, .address p, .email p{
+    color: white;
+    font-size: 14px;
+}
+
+.contact-img{
+    width: 18px;
+    height: 18px;
+}
+/*End of Footer Section*/
+
+/*Policy Page*/
+#policy-page{
+    background: #FFF8F3;
+    padding: 100px 60px 100px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/*Shipping Policy Section*/
+.shipping-policy, .privacy-policy, .terms-and-conditions{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 60%;
+    align-self: center;
+}
+
+.policy-h1{
+    color: #17341D; 
+}
+
+.num-head{
+    display: flex;
+    gap: 20px;
+}
+
+.num-head h4{
+    color: #17341D;
+    font-size: 18px;
+}
+
+.policies p{
+    color:#17341D;
+    font-size: 15px;
+}
+/*End of Shipping Policy Section*/
+
+/*End of Policy page*/
+
+
+
+/*Mobile Screen*/
+@media screen and (max-width: 768px) {
+    /*Navigation Section*/
+    header{
+        display: none;
+    }
+
+    nav{
+        background: #FFF8F3;
+        display: flex;
+        justify-content: space-between;
+        height: 60px;
+        padding: 0px 20px 0px 20px;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid #34171738;
+    }
+
+    .nav-icon{
+        width: 20px;
+        height: 20px;
+    }
+
+    .btn{
+        background: #17341D;
+        color: white;
+        padding: 11px;
+        border-radius: 5px;
+        font-size: 13px;
+    }
+    /*End of Navigation Section*/
+
+    /*Hero Section*/
+    .hero-section{
+        height: 140vh;
+        padding-left: 20px;
+        padding-right: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .hero-info{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .hero-text{
+        color: white;
+        font-size: 40px;
+        letter-spacing: -2px;
+        line-height: 45px;
+    }
+
+    .hero-subtext{
+        color: white;
+        font-size: 13px;
+    }
+
+    .hero-imgs{
+        width: 100%;
+    }
+    
+    .hero-img{
+        width: 190px;
+        height: 240px;
+        border: 5px white solid;
+        border-radius: 5px;
+    }
+
+    .stats{
+        display: flex;
+        gap: 20px;
+    }
+
+    #picone{
+        position: absolute;
+        top: 70%;
+        right: 300px;
+        transform: rotate(-6deg);
+    }
+    
+    #pictwo{
+        position: absolute;
+        right: 100px;
+        top: 85%;
+        transform: rotate(6deg);
+    }
+}
